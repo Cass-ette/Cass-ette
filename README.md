@@ -112,9 +112,6 @@ Turn match data into a post-match film: player comparisons, animated radar chart
   <a href="https://github.com/Cass-ette/matchcut"><img src="assets/projects/matchcut-faker-aug16-g2.jpg" width="680" alt="Matchcut current video output: Faker portrait, equipment and runes, Gen.G vs T1, August 16, 2026, game 2" /></a>
 </p>
 
-- [fastlol](https://github.com/Cass-ette/fastlol) · `CLI` — League of Legends data, with U.GG scraping.
-- [FFmpeg GUI Converter](https://github.com/Cass-ette/ffmpeg-gui-converter) · `Desktop` — Video, audio, and container conversion with Go / Fyne.
-
 #### <img src="assets/profile-icons/apps.svg" width="20" height="20" alt="" /> Everyday apps
 
 <a href="https://github.com/Cass-ette/nearby"><img align="right" src="assets/projects/nearby.png" width="64" height="64" alt="Nearby app icon" /></a>
@@ -133,15 +130,14 @@ Passwords, keys, TOTP codes, and sensitive notes in a local encrypted vault, unl
 
 <br clear="both" />
 
-- [Possible Forest / 可能森林](https://github.com/Cass-ette/possible-forest) · `iOS / iPadOS` — Flexible task planning with branching outcomes and a companion pet.
-- [GoatMarkdown](https://github.com/Cass-ette/GoatMarkdown) · `macOS` — A Markdown reader with multiple windows, search, bookmarks, and highlights.
-
 #### <img src="assets/profile-icons/tools.svg" width="20" height="20" alt="" /> Developer tools & languages
 
-**[Gwen](https://github.com/Cass-ette/gwen-lang)** · `CLI`<br />
-A language for backend and automation work, from an interpreter and type checker to a C compilation backend.
+<a href="https://github.com/Cass-ette/agent-workbench"><img align="right" src="assets/projects/agent-workbench.png" width="64" height="64" alt="Agent Workbench app icon" /></a>
 
-- [algosketch](https://github.com/Cass-ette/algosketch) · `CLI` — Turn Python, Java, C++, and Go algorithms into pseudocode and explanations.
+**[Agent Workbench](https://github.com/Cass-ette/agent-workbench)** · `macOS / Windows / Android`<br />
+A terminal workbench for Claude Code and Codex with isolated sessions, reusable model and gateway profiles, and Android access to desktop sessions.
+
+<br clear="both" />
 
 <a href="https://github.com/Cass-ette/DevMacpp"><img align="right" src="assets/projects/devmacpp.png" width="64" height="64" alt="DevMac++ app icon" /></a>
 
@@ -168,30 +164,7 @@ Menu bar proxy management with subscriptions, system proxy status, and connectiv
 
 <br clear="both" />
 
-- [MAA Remoter](https://github.com/Cass-ette/ArknightsMaaRemoter-) · `Web / server` — A self-hosted MAA backend and dashboard for remote tasks, status, and screenshots.
-
-#### <img src="assets/profile-icons/finance.svg" width="20" height="20" alt="" /> Finance & data analysis
-
-**[Treasure](https://github.com/Cass-ette/treasure)** · `Web`<br />
-Manage fund holdings across accounts, track NAV, and see where returns come from.
-
-- [ETF CLI](https://github.com/Cass-ette/etf-cli) · `CLI` — A-share ETF and OTC fund quotes, pair management, and watchlists.
-- [QuanTrader](https://github.com/Cass-ette/QuanTrader) · `Python` — An ETH/USDT strategy experiment with trend following and volatility filters.
-
-<details>
-  <summary>More projects</summary>
-
-**Tools & experiments**: [github-real-stars](https://github.com/Cass-ette/github-real-stars) · [mobile-vscode](https://github.com/Cass-ette/mobile-vscode) · [DualPaper](https://github.com/Cass-ette/DualPaper) · [NetKitX Plugins](https://github.com/Cass-ette/NetKitX-Plugins) · [Homelab Monitor](https://github.com/Cass-ette/homelab-monitor) · [Schedule to Calendar](https://github.com/Cass-ette/schedule-to-calendar) · [Tried Solutions](https://github.com/Cass-ette/Tried-Solutions)
-
-**Finance**: [FortuneTale](https://github.com/Cass-ette/FortuneTale-)
-
-**Web**: [Blog](https://github.com/Cass-ette/blog.github.io-) · [Flask API Review](https://github.com/Cass-ette/flask-api-review) · [Flask Device API](https://github.com/Cass-ette/flask_device_api) · [ABDOJ](https://github.com/Cass-ette/abdoj)
-
-**Gaming**: [BetterGI Remoter](https://github.com/Cass-ette/BetterGIRemoter) · [League of Tops](https://github.com/Cass-ette/league-of-tops)
-
 [Browse all repositories](https://github.com/Cass-ette?tab=repositories)
-
-</details>
 
 ---
 

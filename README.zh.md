@@ -112,9 +112,6 @@ current_focus: 创造更多有趣的项目
   <a href="https://github.com/Cass-ette/matchcut"><img src="assets/projects/matchcut-faker-aug16-g2.jpg" width="680" alt="Matchcut 新版实际导出：2026 年 8 月 16 日 Gen.G 对 T1 第二局，Faker 定妆照、装备与符文" /></a>
 </p>
 
-- [fastlol](https://github.com/Cass-ette/fastlol) · `命令行` — 英雄联盟数据工具，支持 U.GG 数据抓取。
-- [FFmpeg GUI Converter](https://github.com/Cass-ette/ffmpeg-gui-converter) · `桌面` — 基于 Go / Fyne 的视频、音频转码与封装工具。
-
 #### <img src="assets/profile-icons/apps.svg" width="20" height="20" alt="" /> 生活与效率
 
 <a href="https://github.com/Cass-ette/nearby"><img align="right" src="assets/projects/nearby.png" width="64" height="64" alt="附近 App 图标" /></a>
@@ -133,15 +130,14 @@ current_focus: 创造更多有趣的项目
 
 <br clear="both" />
 
-- [Possible Forest / 可能森林](https://github.com/Cass-ette/possible-forest) · `iOS / iPadOS` — 用任务分支和宠物陪伴，设计弹性任务规划。
-- [GoatMarkdown](https://github.com/Cass-ette/GoatMarkdown) · `macOS` — 支持多窗口、目录、搜索、书签与高亮的 Markdown 阅读器。
-
 #### <img src="assets/profile-icons/tools.svg" width="20" height="20" alt="" /> 开发工具与语言
 
-**[Gwen](https://github.com/Cass-ette/gwen-lang)** · `命令行`<br />
-面向后端与自动化的语言，从解释器、类型检查器，一直做到 C 编译后端。
+<a href="https://github.com/Cass-ette/agent-workbench"><img align="right" src="assets/projects/agent-workbench.png" width="64" height="64" alt="Agent Workbench 应用图标" /></a>
 
-- [algosketch](https://github.com/Cass-ette/algosketch) · `命令行` — 把 Python、Java、C++、Go 的算法代码转为伪代码与中英文解释。
+**[Agent Workbench](https://github.com/Cass-ette/agent-workbench)** · `macOS / Windows / Android`<br />
+Claude Code 与 Codex 的终端工作台，支持独立会话、复用模型与网关配置，以及通过 Android 接续桌面会话。
+
+<br clear="both" />
 
 <a href="https://github.com/Cass-ette/DevMacpp"><img align="right" src="assets/projects/devmacpp.png" width="64" height="64" alt="DevMac++ 应用图标" /></a>
 
@@ -168,30 +164,7 @@ current_focus: 创造更多有趣的项目
 
 <br clear="both" />
 
-- [MAA Remoter](https://github.com/Cass-ette/ArknightsMaaRemoter-) · `Web / 服务端` — 自托管的 MAA 远程控制后端与面板，支持任务下发、状态与截图。
-
-#### <img src="assets/profile-icons/finance.svg" width="20" height="20" alt="" /> 金融与数据分析
-
-**[Treasure](https://github.com/Cass-ette/treasure)** · `Web`<br />
-多账户基金持仓管理、净值追踪与收益分析，看清资金分布和收益来源。
-
-- [ETF CLI](https://github.com/Cass-ette/etf-cli) · `命令行` — 查询 A 股 ETF 与场外基金行情，管理配对与关注列表。
-- [QuanTrader](https://github.com/Cass-ette/QuanTrader) · `Python` — ETH/USDT 趋势跟踪与波动率过滤策略实验。
-
-<details>
-  <summary>更多项目</summary>
-
-**工具与实验**：[github-real-stars](https://github.com/Cass-ette/github-real-stars) · [mobile-vscode](https://github.com/Cass-ette/mobile-vscode) · [DualPaper](https://github.com/Cass-ette/DualPaper) · [NetKitX Plugins](https://github.com/Cass-ette/NetKitX-Plugins) · [Homelab Monitor](https://github.com/Cass-ette/homelab-monitor) · [Schedule to Calendar](https://github.com/Cass-ette/schedule-to-calendar) · [Tried Solutions](https://github.com/Cass-ette/Tried-Solutions)
-
-**金融**：[FortuneTale](https://github.com/Cass-ette/FortuneTale-)
-
-**Web**：[Blog](https://github.com/Cass-ette/blog.github.io-) · [Flask API Review](https://github.com/Cass-ette/flask-api-review) · [Flask Device API](https://github.com/Cass-ette/flask_device_api) · [ABDOJ](https://github.com/Cass-ette/abdoj)
-
-**游戏**：[BetterGI Remoter](https://github.com/Cass-ette/BetterGIRemoter) · [League of Tops](https://github.com/Cass-ette/league-of-tops)
-
 [浏览全部仓库](https://github.com/Cass-ette?tab=repositories)
-
-</details>
 
 ---
 
